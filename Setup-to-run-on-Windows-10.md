@@ -11,12 +11,16 @@ PATH needs both
 
 pip install the following
 * virtualenv
-* virtuanenvwrapper-win
+* virtuanenvwrapper-win (docs here https://virtualenvwrapper.readthedocs.io/en/latest/index.html)
 
+Make a virtualenv, project directory and switch to it:
 mkproject <proj name>
-cdvirtualenv <proj name>
 
-pip install the following in this project (this is per the README from Mr. Holden):
+This might (by default) use the system install of Python. 3.6 we installed.
+
+Now install the application specific packages into the virtualenv.
+
+pip install (this is per the README from Mr. Holden):
 * numpy
 * scipy
 * Pillow
