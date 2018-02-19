@@ -1,6 +1,10 @@
-As the code depends on CUDA its clearly going to need an NVidia GPU.
+# Hardware
 
-Requires Python 3 (though Mr. Holden indicates 2.7 would likely work).
+Lots of memory and an NVidia GPU supporting CUDA is required (specifics after I get it running).
+
+# Software
+
+Requires Python 3 (though Mr. Holden indicates 2.7 would likely work with a bit of editing).
 
 Installed Python 3.6.4 (x64) from https://www.python.org/downloads/windows/
 
@@ -26,5 +30,9 @@ pip install (this is per the README from Mr. Holden):
 * Pillow
 * theano
 
-Next up we need CUDA and cudaNN... more here once I find them :-)
+The code is based on the (now classic) Theano ML/DL computation framework and in particular its support for tensor math on GPUs. 
 
+Windows installation docs here
+http://deeplearning.net/software/theano/install_windows.html
+
+Installing Theano itself is easy, but adding GPU support requires installing CUDA from NVidia, and installing libgpuarray (a specific version).
