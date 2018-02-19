@@ -14,8 +14,6 @@ Kudos to Mr. Dino Konstantopoulos!
 
 # Tricky Bits
 
-CUDA toolchain for Visual Studio only supports specific versions of the Platform Toolset.
+Building the CUDA sample apps, as suggested in Mr. Konstantopoulos blog, failed. This is because the CUDA toolchain for Visual Studio only supports specific versions of the Platform Toolset. It was neccessary to change the (project) -> Properties -> General -> Platform Toolset to Visual Studio 2015 (v140)
 
-It was neccessary to change the (project) -> Properties -> General -> Platform Toolset to Visual Studio 2015 (v140)
 
-That change is needed to allow building the CUDA sample apps (as suggested in Mr. Konstantopoulos blog).
