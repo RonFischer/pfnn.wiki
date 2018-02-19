@@ -6,8 +6,8 @@ Installed Python 3.6.4 (x64) from https://www.python.org/downloads/windows/
 
 It can be installed with Python added to the PATH or that can be setup after install. 
 PATH needs both 
-* <user>\AppData\Local\Programs\Python\Python36 (for python.exe)
-* <user>\AppData\Local\Programs\Python\Python36\Scripts (for pip)
+* (your user dir)\AppData\Local\Programs\Python\Python36 (for python.exe)
+* (your user dir)\AppData\Local\Programs\Python\Python36\Scripts (for pip)
 
 pip install the following
 * virtualenv
